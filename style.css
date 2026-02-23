@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body{
+    background-color:rgb(13, 151, 156);
+}
+nav{
+    display: flex;
+    height: 55px;
+    justify-content: space-between;
+    align-items: center;
+    background-color:rgb(149, 247, 247);
+}
+.navlink{
+    display: flex;
+     list-style: none;
+    gap: 30%;
+}
+.navlink li a{
+    text-decoration: none;
+    color: maroon;
+    font-size: 22px;
+    font-weight:600;
+}
+.logo{
+    margin: 0px 15px;
+    font-weight: bolder;
+    font-size: 25px;
+    color: rgb(245, 157, 5);
+}
+button{
+    margin-right: 15px;
+    padding: 10px 15px;
+    color: rgb(245, 157, 5);
+    font-size: medium;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    background-color: lightseagreen;
+}
